@@ -6,7 +6,7 @@
 
 Develop a lightweight program or web application that allows our clients, David Kainer, Thomas Davis and more generally any researcher, the ability to enter, control and navigate their sample and process history. This involves primarily producing a program with CRUD functionality and viewability of sample sets and processes and ultimately will include the ability to view history and import and export data in files. This must result in a useful product that is simple to install and run, customisable, highly responsive and easy to use.
 
-**Scenarios for MVP**
+###Scenarios for MVP
 
 ***Note: These scenarios were developed for an ideal MVP. Our current MVP includes most but not all features described, most notably missing the file menu, deletion of samples and nodes and options for processing data.***
 
@@ -84,8 +84,7 @@ A menu with two options appears when right-clicking a table that is not the root
 ![alt text](https://github.com/u5564707/RSMS/blob/master/wiki/pics/19.png)
 
 ![alt text](https://github.com/u5564707/RSMS/blob/master/wiki/pics/20.png)
-
-**Scenarios for future releases**
+###Scenarios for future releases
 
 -   Export sample, sample set and process data
 
@@ -97,7 +96,7 @@ A menu with two options appears when right-clicking a table that is not the root
 
 -   Copy data when processing
 
-**Other possible scenarios for future releases**
+####Other possible scenarios for future releases
 
 -   Delete process attributes
 
@@ -105,7 +104,7 @@ A menu with two options appears when right-clicking a table that is not the root
 
 -   Merge nodes
 
-**Milestones**
+####Milestones
 
 Semester A, week 13: MVP developed, including:
 
