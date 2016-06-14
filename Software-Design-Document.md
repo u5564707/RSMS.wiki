@@ -1,8 +1,8 @@
-**[Software Design Document in google docs](https://docs.google.com/document/d/1V5W6jcn4-5M7eKdsL9D3jVWZHcqIp3KU3WDkqlqhMr4/edit)**
 
-**Research Sample Management System**
 
-**Statement of goals**
+#Research Sample Management System
+
+##Statement of goals
 
 Develop a lightweight program or web application that allows our clients, David Kainer, Thomas Davis and more generally any researcher, the ability to enter, control and navigate their sample and process history. This involves primarily producing a program with CRUD functionality and viewability of sample sets and processes and ultimately will include the ability to view history and import and export data in files. This must result in a useful product that is simple to install and run, customisable, highly responsive and easy to use.
 
