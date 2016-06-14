@@ -1,4 +1,4 @@
-**Software Design Document**
+**[Software Design Document in google docs](https://docs.google.com/document/d/1V5W6jcn4-5M7eKdsL9D3jVWZHcqIp3KU3WDkqlqhMr4/edit)**
 
 **Research Sample Management System**
 
